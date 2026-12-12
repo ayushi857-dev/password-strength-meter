@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Password Strength Meter</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>Check your password</h1>
+    <p class="sub">See how strong your password is, in real time.</p>
+
+    <div class="input">
+      <input id="pw" type="password" placeholder="Type a password" autocomplete="off" />
+      <button class="eye" id="eye" aria-label="Show password">👁</button>
+    </div>
+
+    <div class="bar"><span id="bar"></span></div>
+    <div class="row"><span class="label" id="label">Empty</span><span class="entropy" id="entropy"></span></div>
+
+    <ul class="rules" id="rules">
+      <li data-r="len"><span class="dot"></span>At least 12 characters</li>
+      <li data-r="upper"><span class="dot"></span>Uppercase and lowercase letters</li>
+      <li data-r="num"><span class="dot"></span>At least one number</li>
+      <li data-r="sym"><span class="dot"></span>At least one symbol</li>
+      <li data-r="common"><span class="dot"></span>Not a common password</li>
+    </ul>
+    <div class="tip" id="tip"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
